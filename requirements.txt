@@ -1,1 +1,6 @@
 fake_useragent
+colored
+time 
+sys
+termcolor
+pyfiglet
